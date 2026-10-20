@@ -87,6 +87,16 @@ Get direct access to Savitribai Phule Pune University (SPPU) official engineerin
 
 - **First Year (F.E.) - Semester 2:** [Download PDF](https://raw.githubusercontent.com/pinakdhabu/Sppuqp/refs/heads/main/F.E.%202024%20PATTERN%20SEM%202%20April%202025.pdf)
 
+### October 2025 Exam Papers (2019 Pattern)
+
+- **Second Year (S.E.):** [Download PDF](http://collegecirculars.unipune.ac.in/sites/examdocs/OCTOBER%20%202025/S.E.%20(%202019%20PATTERN%20).pdf)
+- **Third Year (T.E.):** [Download PDF](http://collegecirculars.unipune.ac.in/sites/examdocs/OCTOBER%20%202025/T.E.%20(%202019%20PATTERN%20).pdf)
+- **Final Year (B.E.):** [Download PDF](http://collegecirculars.unipune.ac.in/sites/examdocs/OCTOBER%20%202025/B.E%20(%202019%20PATTERN%20).pdf)
+
+### October 2025 Exam Papers (2024 Pattern - New Curriculum)
+
+- **Second Year (S.E.)(Only sem 3 for this session):** [Download PDF](http://collegecirculars.unipune.ac.in/sites/examdocs/OCTOBER%20%202025/S.E.%20(%202024%20PATTERN%20).pdf)
+
 ---
 
 ## SPPU Official Question Banks
